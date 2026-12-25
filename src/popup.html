@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Rewuu Feedback Forms</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="panel">
+    <h1 class="title">Rewuu Feedback Forms</h1>
+    <p class="hint">Paste the feedback form link you published on Rewuu.</p>
+    <label class="label" for="formUrl">Form link</label>
+    <input id="formUrl" class="input" type="url" placeholder="https://rewuu.com/f/your-form" autocomplete="off" spellcheck="false">
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+    <div class="actions">
+      <button id="save" class="button primary" type="button">Save link</button>
+      <button id="open" class="button" type="button">Open form</button>
+      <button id="insert" class="button" type="button">Insert into email</button>
+    </div>
+    <p class="footnote">The link is stored only in this browser.</p>
+  </main>
+  <script src="lib.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

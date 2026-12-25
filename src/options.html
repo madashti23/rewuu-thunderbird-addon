@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Rewuu Feedback Forms options</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <main class="page">
+    <h1>Rewuu Feedback Forms</h1>
+    <p class="hint">Store the feedback form link you published on Rewuu. It is used when you click the compose window button or “Insert into email”.</p>
+    <label for="formUrl">Form link</label>
+    <input id="formUrl" type="url" placeholder="https://rewuu.com/f/your-form" autocomplete="off" spellcheck="false">
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+    <div class="actions">
+      <button id="save" type="button">Save</button>
+      <button id="open" type="button">Open form</button>
+    </div>
+    <p class="footnote">Only links on https://rewuu.com/f/... are accepted. Nothing leaves this browser.</p>
+  </main>
+  <script src="lib.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>

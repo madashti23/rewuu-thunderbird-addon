@@ -1,0 +1,13 @@
+{
+  "name": "rewuu-thunderbird-addon",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Rewuu Feedback Forms — Thunderbird MailExtension. Insert a Rewuu feedback form link into the email you are writing.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test",
+    "scan:wording": "node scripts/wording-scan.mjs",
+    "build": "bash scripts/build-xpi.sh",
+    "lint:webext": "npx --yes web-ext lint --source-dir dist/stage --output json"
+  }
+}
